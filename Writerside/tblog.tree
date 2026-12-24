@@ -9,6 +9,8 @@
     <toc-element topic="About-Me.md"/>
     <toc-element topic="技术文章.md">
         <toc-element topic="工具推荐.md">
+            <toc-element topic="其他实用工具.md"/>
+            <toc-element topic="Web-开发工具.md"/>
             <toc-element topic="AI-Agent工具.md"/>
         </toc-element>
         <toc-element topic="MQ.md">
